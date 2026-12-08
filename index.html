@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Your Name – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,45 +21,71 @@
   </header>
  
   <main>
-    <!-- 1. INTRO: change the text between the tags -->
-    <section class="intro">
-      <h1>Hi, I'm Your Name. I build things with code.</h1>
-      <p>Student in Oulu, Finland. I like Java, electronics and making stuff that works.</p>
-      <a class="button" href="#projects">See my projects</a>
-    </section>
  
-    <!-- 2. PROJECTS: copy one <article> block for each new project -->
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <article class="project">
-          <h3>Project name</h3>
-          <p>One or two sentences: what it does and what you used.</p>
-          <p class="tags">Java, Arduino</p>
-          <a href="https://github.com/your-username/your-repo">View on GitHub</a>
-        </article>
- 
-        <article class="project">
-          <h3>Another project</h3>
-          <p>Write what problem it solves.</p>
-          <p class="tags">HTML, CSS</p>
-          <a href="https://github.com/your-username/another-repo">View on GitHub</a>
-        </article>
+    <!-- 1. HERO: the big first screen. Change the words. -->
+    <section class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <p class="hello">Hi, I'm Your Name</p>
+      <h1>I build software and gadgets that actually work.</h1>
+      <p class="lead">Student developer. I like Java, electronics and turning ideas into real things.</p>
+      <div class="actions">
+        <a class="button" href="#projects">See my projects</a>
+        <a class="button ghost" href="#contact">Get in touch</a>
       </div>
     </section>
  
-    <!-- 3. ABOUT -->
+    <!-- 2. PROJECTS: copy one <a class="project"> block for each new project -->
+    <section id="projects">
+      <h2>Projects</h2>
+ 
+      <a class="project" href="https://github.com/your-username/your-repo">
+        <div>
+          <h3>Project name</h3>
+          <p>One sentence: what it does and why it is cool.</p>
+        </div>
+        <span class="tags">Java · Arduino</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+ 
+      <a class="project" href="https://github.com/your-username/another-repo">
+        <div>
+          <h3>Another project</h3>
+          <p>One sentence about the problem it solves.</p>
+        </div>
+        <span class="tags">HTML · CSS</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+ 
+      <a class="project" href="https://github.com/your-username/third-repo">
+        <div>
+          <h3>Third project</h3>
+          <p>One sentence about what you learned.</p>
+        </div>
+        <span class="tags">Python</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+ 
+    <!-- 3. ABOUT + SKILLS -->
     <section id="about">
       <h2>About me</h2>
-      <p>Write 2–3 sentences about your studies, your interests and what you want to learn next.</p>
+      <p class="about-text">Write 2–3 sentences about your studies, what you enjoy building and what you want to learn next.</p>
+      <ul class="skills">
+        <li>Java</li>
+        <li>Python</li>
+        <li>HTML &amp; CSS</li>
+        <li>Git</li>
+        <li>Arduino</li>
+      </ul>
     </section>
+ 
   </main>
  
   <!-- 4. CONTACT -->
   <footer id="contact">
-    <h2>Contact</h2>
-    <p><a href="mailto:you@example.com">you@example.com</a></p>
-    <p><a href="https://github.com/your-username">github.com/your-username</a></p>
+    <h2>Let's build something.</h2>
+    <a class="mail" href="mailto:you@example.com">you@example.com</a>
+    <p><a href="https://github.com/your-username">GitHub</a> · <a href="https://www.linkedin.com/in/your-name">LinkedIn</a></p>
   </footer>
  
 </body>
